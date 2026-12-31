@@ -9,6 +9,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+      - run: ln -s Bass.h app/src/main/cpp/SAMPMOBILE/Deps/Bass/bass.h
       - run: bash gradlew assembleDebug -PskipGtasaCheck=true
       - uses: actions/upload-artifact@v4
         with:
